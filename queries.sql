@@ -1,4 +1,4 @@
--- Query 1
+
 SELECT
     b.id              AS booking_id,
     u.name            AS attendee_name,
@@ -12,7 +12,7 @@ INNER JOIN users  AS u ON u.id = b.attendee_id
 INNER JOIN events AS e ON e.id = b.event_id
 ORDER BY b.id ASC;
 
--- Query 2
+
 SELECT
     e.id       AS event_id,
     e.title    AS title,
@@ -25,7 +25,7 @@ WHERE NOT EXISTS (
 )
 ORDER BY e.id ASC;
 
--- Query 3
+
 SELECT
     e.id              AS event_id,
     e.title           AS title,
@@ -37,7 +37,7 @@ WHERE e.category = 'tech'
   AND e.date >= TIMESTAMPTZ '2027-02-01 09:00:00+06'
 ORDER BY e.date ASC, e.id ASC;
 
--- Query 4
+
 SELECT
     e.id                  AS event_id,
     e.title               AS title,
