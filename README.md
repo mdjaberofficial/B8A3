@@ -57,7 +57,7 @@ EventHive stores accounts (`users`), organized events (`events`), and ticket res
 
 ## ERD
 
-[EventHive ERD](https://drive.google.com/file/d/1Cy7s3Y2Bt5UjrdeWPFPIAzIK_FD72VEz/view?usp=sharing)
+[EventHive ERD](<https://drawsql.app/teams/mdjaberofficial/diagrams/eventhive-erd>)
 
 ## `queries.sql` Explanation
 
@@ -68,4 +68,4 @@ EventHive stores accounts (`users`), organized events (`events`), and ticket res
 
 ## Viva Video
 
-[Viva Video Link](https://drive.google.com/drive/folders/1EGJYWgg9f4yZbiFDI-qxSwzFjEMKwvvv?usp=sharing)
+[Viva Video Link](<https://drive.google.com/drive/folders/1EGJYWgg9f4yZbiFDI-qxSwzFjEMKwvvv?usp=sharing>)
